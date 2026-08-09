@@ -19,6 +19,16 @@ typedef struct {
 void clear(void);
 int scan(char *dest_addr, uint32_t n_bytes);
 int print(const char *str);
+int printf(const char *fmt, ...);
+int fprintf(IO_STREAM *ss, const char *fmt, ...);
+int dprintf(int fd, const char* fmt, ...);
+int sprintf(char *buff, const char *fmt, ...);
+int snprintf(char *buff, size_t n, const char *fmt, ...);
+int vprintf(const char *fmt, va_list ap);
+int vfprintf(IO_STREAM *ss, const char *fmt, va_list ap);
+int vdprintf(int fd, const char *fmt, va_list ap);
+int vsprintf(char *buff, const char *fmt, va_list ap);
+int vsnprintf(char *buff, size_t n, const char *fmt, va_list ap);
 void error(const char *msg, int err_code);
 void fflush(IO_STREAM *s);
 int fopen(const char *filename, uint32_t flags, IO_STREAM *s, void *buff, uint32_t buff_size, uint32_t mode);

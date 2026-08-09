@@ -3,5 +3,8 @@
 #include "defs.h"
 
 int scan(char *buf, uint32_t n) {
- return io_scan(buf, n);
+ int b = io_scan(buf, n);
+ b--;
+ buf[b] = 0;
+ return b;
 }

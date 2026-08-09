@@ -1,7 +1,7 @@
 .intel_syntax noprefix
 
-.global str_aatoi64
-str_aatoi64:
+.global str_atoi64
+str_atoi64:
   # str_atoi64(rdi = str_addr)
   # Prologue
   push rbx
