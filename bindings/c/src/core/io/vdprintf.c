@@ -1,6 +1,7 @@
 #include "io.h"
 #include "defs.h"
 #include "system.h"
+#include "memory.h"
 
 int vdprintf(int fd, const char *fmt, va_list ap) {
   va_list aap;
