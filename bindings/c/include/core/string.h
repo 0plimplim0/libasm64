@@ -19,5 +19,6 @@ int64_t atoi64(const char *s);
 uint64_t uatoi64(const char *s);
 void itoa64(int64_t i, char *s);
 void uitoa64(uint64_t i, char *s);
+uint32_t strnlen(const char *str, uint32_t n);
 
 #endif
