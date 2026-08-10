@@ -10,5 +10,6 @@ void free(void *m);
 void memmov(void *dest, const void *src, size_t n);
 void memset(void *m, uint8_t b, size_t n);
 void* realloc(void *m, size_t size);
+void* memchr(void *m, uint8_t b, size_t n);
 
 #endif

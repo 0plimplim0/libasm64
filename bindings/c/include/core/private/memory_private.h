@@ -9,5 +9,6 @@ extern void mem_cpy(const void *src, void *dest, size_t n);   // Yeah, the args 
 extern void mem_free(void *m);
 extern void mem_mov(const void *src, void *dest, size_t n);   // This too :p
 extern void mem_set(void *m, size_t n, uint8_t byte);
+extern void* mem_chr(void *m, uint8_t b, size_t n);
 
 #endif
